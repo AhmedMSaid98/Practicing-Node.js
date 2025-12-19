@@ -1,0 +1,20 @@
+{
+    "name": "express-lib-practicing",
+    "version": "1.0.0",
+    "description": "",
+    "main": "src/server.ts",
+    "scripts": {
+        "build": "tsc",
+        "start": "node dist/server.js",
+        "bs": "npx tsc && node dist/server.js"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@types/express": "^5.0.5",
+        "dotenv": "^17.2.3",
+        "express": "^5.1.0",
+        "typescript": "^5.9.3"
+    }
+}

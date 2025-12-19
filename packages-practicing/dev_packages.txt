@@ -1,0 +1,15 @@
+npm i 
+typescript
+@types/express
+nodemon
+@types/jsonwebtoken
+@types/multer
+@types/cors
+@types/express-rate-limit
+@types/redis
+@types/express-http-proxy
+@types/joi
+prisma
+tsx
+
+--save-dev

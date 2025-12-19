@@ -1,0 +1,12 @@
+model SocialAccount {
+    id           String   @id @default(cuid())
+    provider     String
+    providerId   String
+    accessToken  String? // store if you want to call provider APIs
+    refreshToken String?
+    userId       String
+    user         User     @relation(fields: [userId], references: [id])
+    createdAt    DateTime @default(now())
+
+    @@unique([provider, providerId])
+}

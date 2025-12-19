@@ -1,0 +1,24 @@
+{
+    "name": "prisma-practicing",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "pgenerate": "npx prisma generate --schema ./prisma && npx prisma db push --schema ./prisma"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@prisma/client": "^7.0.1",
+        "dotenv": "^17.2.3",
+        "typescript": "^5.9.3"
+    },
+    "prisma": {
+        "schema": "./prisma"
+    },
+    "devDependencies": {
+        "prisma": "^7.0.1"
+    }
+}

@@ -1,0 +1,27 @@
+npm i
+bcryptjs
+bcrypt
+argon2
+dotenv
+mongoose
+express
+jsonwebtoken
+multer
+cloudinary
+socket.io
+@apollo/server
+graphql
+graphql-tag
+cors
+express-rate-limit
+redis
+ioredis
+rate-limit-redis
+express-http-proxy
+helmet
+winston
+joi
+rate-limiter-flexible
+amqplib
+@prisma/client
+zod

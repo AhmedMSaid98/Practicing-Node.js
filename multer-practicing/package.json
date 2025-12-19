@@ -1,0 +1,31 @@
+{
+    "name": "multer-practicing",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1",
+        "start": "npx tsc && node dist/server.js",
+        "dev": "tsx watch src/server.ts"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@prisma/adapter-pg": "^7.1.0",
+        "@prisma/client": "^7.1.0",
+        "express": "^5.2.1",
+        "multer": "^2.0.2",
+        "zod": "^4.1.13"
+    },
+    "devDependencies": {
+        "@types/express": "^5.0.6",
+        "@types/multer": "^2.0.0",
+        "prisma": "^7.1.0",
+        "tsx": "^4.21.0",
+        "typescript": "^5.9.3"
+    },
+    "prisma": {
+        "schema": "./prisma"
+    }
+}
